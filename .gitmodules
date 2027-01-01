@@ -1,0 +1,8 @@
+[submodule "42-libft"]
+	path = 42-libft
+	url = git@github.com:mepadev/42-libft.git
+	branch = main
+[submodule "42-gnl"]
+	path = 42-gnl
+	url = git@github.com:mepadev/42-gnl.git
+	branch = main
